@@ -1,12 +1,12 @@
 import sys
-import evdev
+import evdev # pyright: ignore[reportMissingImports]
 import math
 import asyncio
 import lgpio
 import time
 
 sys.path.append('/home/tah/GitHub/TAH-ROBOT/gamepad')
-from gamepad_usb import Gamepad
+from gamepad_usb import Gamepad # pyright: ignore[reportMissingImports]
 
 running     = True
 PWM_PIN_1   = 17

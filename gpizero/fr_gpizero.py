@@ -1,5 +1,5 @@
-import gpiozero
-from gpiozero.pins.lgpio import LGPIOFactory
+import gpiozero  # type: ignore
+from gpiozero.pins.lgpio import LGPIOFactory # type: ignore
 import time
 
 PWM_PIN_1       = 17

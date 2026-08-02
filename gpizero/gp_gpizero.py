@@ -1,14 +1,14 @@
 import sys
-import evdev
+import evdev # type: ignore
 import math
 import sys
 import asyncio
-import gpiozero
-from gpiozero.pins.lgpio import LGPIOFactory
+import gpiozero  # type: ignore
+from gpiozero.pins.lgpio import LGPIOFactory # type: ignore
 import time
 
 sys.path.append('/home/tah/GitHub/TAH-ROBOT/gamepad')
-from gamepad_usb import Gamepad
+from gamepad_usb import Gamepad # type: ignore
 
 running     = True
 PWM_PIN_1   = 17
