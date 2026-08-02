@@ -4,7 +4,7 @@ import time
 PWM_PIN_1       = 17
 PWM_PIN_2       = 27
 PWM_FREQ        = 2500           
-PWM_DUTY_CYCLE  = 10
+PWM_DUTY_CYCLE  = 45
 
 chip = lgpio.gpiochip_open(4)
 if chip < 0: exit()
@@ -24,7 +24,7 @@ try:
         print("part 1")
         lgpio.tx_pwm(chip, PWM_PIN_1, PWM_FREQ, PWM_DUTY_CYCLE, 0, 0)
         lgpio.tx_pwm(chip, PWM_PIN_2, PWM_FREQ, 0, 0, 0)
-        time.sleep(60)
+        time.sleep(30)
 
         print("pause")
         lgpio.tx_pwm(chip, PWM_PIN_1, PWM_FREQ, 0, 0, 0)
@@ -34,7 +34,7 @@ try:
         print("part 2")
         lgpio.tx_pwm(chip, PWM_PIN_1, PWM_FREQ, 0, 0, 0)
         lgpio.tx_pwm(chip, PWM_PIN_2, PWM_FREQ, PWM_DUTY_CYCLE, 0, 0)
-        time.sleep(60)
+        time.sleep(30)
         
         print("pause")
         lgpio.tx_pwm(chip, PWM_PIN_1, PWM_FREQ, 0, 0, 0)

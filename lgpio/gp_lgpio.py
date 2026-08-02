@@ -6,7 +6,7 @@ import lgpio
 import time
 
 sys.path.append('/home/tah/GitHub/TAH-ROBOT/gamepad')
-from gamepad import Gamepad
+from gamepad_usb import Gamepad
 
 running     = True
 PWM_PIN_1   = 17

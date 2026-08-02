@@ -8,12 +8,12 @@ from gpiozero.pins.lgpio import LGPIOFactory
 import time
 
 sys.path.append('/home/tah/GitHub/TAH-ROBOT/gamepad')
-from gamepad import Gamepad
+from gamepad_usb import Gamepad
 
 running     = True
 PWM_PIN_1   = 17
 PWM_PIN_2   = 27
-PWM_FREQ    = 10000           
+PWM_FREQ    = 1000           
 MAX_PWM     = 0.90
 
 # -----------------------------------

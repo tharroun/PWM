@@ -4,8 +4,8 @@ import time
 
 PWM_PIN_1       = 17
 PWM_PIN_2       = 27
-PWM_FREQ        = 1000           
-PWM_DUTY_CYCLE  = 0.4
+PWM_FREQ        = 2500           
+PWM_DUTY_CYCLE  = 0.45
 
 factory = LGPIOFactory(chip=0)
 
@@ -22,22 +22,22 @@ try:
         print("part 1")
         device1.value=PWM_DUTY_CYCLE
         device2.value=0
-        time.sleep(5)
+        time.sleep(30)
 
         print("pause")
         device1.value=0
         device2.value=0
-        time.sleep(2)
+        time.sleep(1)
 
         print("part 2")
         device1.value=0
         device2.value=PWM_DUTY_CYCLE
-        time.sleep(5)
+        time.sleep(30)
 
         print("pause")
         device1.value=0
         device2.value=0
-        time.sleep(2)
+        time.sleep(1)
 
 except KeyboardInterrupt:
     print("\nExiting and cleaning up...")
