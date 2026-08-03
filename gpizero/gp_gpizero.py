@@ -12,7 +12,7 @@ from gamepad_usb import Gamepad # type: ignore
 
 running     = True
 PWM_PIN_1   = 17
-PWM_PIN_2   = 27
+PWM_PIN_2   = 22
 PWM_FREQ    = 1000           
 MAX_PWM     = 0.90
 

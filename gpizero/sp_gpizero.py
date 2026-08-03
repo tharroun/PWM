@@ -3,9 +3,9 @@ from gpiozero.pins.lgpio import LGPIOFactory
 import time
 import numpy
 
-PWM_PIN_1       = 17
-PWM_PIN_2       = 27
-PWM_FREQ        = 1000           
+PWM_PIN_1       = 22
+PWM_PIN_2       = 17
+PWM_FREQ        = 500           
 PWM_DUTY_CYCLE  = 0.02
 dc = numpy.linspace(0.02,0.5,num=50,endpoint=True)
 

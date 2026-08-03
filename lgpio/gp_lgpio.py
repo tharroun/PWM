@@ -9,9 +9,9 @@ sys.path.append('/home/tah/GitHub/TAH-ROBOT/gamepad')
 from gamepad_usb import Gamepad # pyright: ignore[reportMissingImports]
 
 running     = True
-PWM_PIN_1   = 17
-PWM_PIN_2   = 27
-PWM_FREQ    = 1000           
+PWM_PIN_1   = 23 # 17
+PWM_PIN_2   = 25 # 22
+PWM_FREQ    = 200           
 MAX_PWM     = 90
 
 # -----------------------------------
@@ -23,10 +23,10 @@ async def listen_00(dev : Gamepad):
     chip_info = lgpio.gpio_get_chip_info(chip)
     print(chip_info)
 
-    res = lgpio.gpio_claim_output(chip, PWM_PIN_1)
+    res = lgpio.gpio_claim_output(chip, PWM_PIN_1, level=0, lFlags=lgpio.SET_PULL_NONE)
     line_info = lgpio.gpio_get_line_info(chip,PWM_PIN_1)
     print(res,line_info)
-    res = lgpio.gpio_claim_output(chip, PWM_PIN_2)
+    res = lgpio.gpio_claim_output(chip, PWM_PIN_2, level=0, lFlags=lgpio.SET_PULL_NONE)
     line_info = lgpio.gpio_get_line_info(chip,PWM_PIN_2)
     print(res,line_info)
 

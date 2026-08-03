@@ -2,8 +2,8 @@ import gpiozero  # type: ignore
 from gpiozero.pins.lgpio import LGPIOFactory # type: ignore
 import time
 
-PWM_PIN_1       = 17
-PWM_PIN_2       = 27
+PWM_PIN_1       = 5
+PWM_PIN_2       = 6
 PWM_FREQ        = 2500           
 PWM_DUTY_CYCLE  = 0.45
 
@@ -22,7 +22,7 @@ try:
         print("part 1")
         device1.value=PWM_DUTY_CYCLE
         device2.value=0
-        time.sleep(30)
+        time.sleep(10)
 
         print("pause")
         device1.value=0
@@ -32,7 +32,7 @@ try:
         print("part 2")
         device1.value=0
         device2.value=PWM_DUTY_CYCLE
-        time.sleep(30)
+        time.sleep(10)
 
         print("pause")
         device1.value=0
